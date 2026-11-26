@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+readme = "README.md"
+name = "lymi-marketplace-cli"
+version = "0.1.0"
+description = "Discover AI tools and agents from the LYMI marketplace"
+requires-python = ">=3.10"
+dependencies = [
+    "rich",
+    "typer",
+    "httpx",
+    "rapidfuzz"
+]
+
+[project.urls]
+Homepage = "https://lymi.io"
+
+[project.scripts]
+lymi = "lymi_cli:app"
+
+[tool.setuptools]
+py-modules = ["lymi_cli"]
